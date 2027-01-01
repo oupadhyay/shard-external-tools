@@ -1,5 +1,9 @@
 # shard-external-tools
 
+> **Status: concluded.** This crate was split out of
+> [Shard](https://github.com/oupadhyay/shard-v2), whose active development ended
+> in October 2026. It gets no more features, dependency updates or security fixes.
+
 `shard-external-tools` contains host-free implementations of Shard tools backed
 by external HTTP services or explicitly supplied processes. It currently owns
 portable weather, finance, Wikipedia, arXiv, web-search, URL-reading, and
